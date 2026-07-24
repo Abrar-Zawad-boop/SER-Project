@@ -1,0 +1,45 @@
+============================================================
+CROSS-LINGUAL TRANSFER LEARNING REPORT
+Model: XGBoost with Transfer Learning
+Source: RAVDESS (English) → Target: SUBESCO (Bengali)
+============================================================
+
+APPROACH COMPARISON
+------------------------------------------------------------
+Zero-shot (English only):
+  Accuracy: 0.2512
+  Macro F1: 0.1049
+
+Fine-tuned (Transfer Learning):
+  Accuracy: 0.8950
+  Macro F1: 0.8945
+  Fine-tune Time: 4.63 seconds
+
+From Scratch (Bengali only):
+  Accuracy: 0.9100
+  Macro F1: 0.9100
+
+Transfer Learning Gain: -0.0150 (-1.65%)
+
+FINE-TUNED MODEL PERFORMANCE
+------------------------------------------------------------
+Training Accuracy:   1.0000
+Test Accuracy:       0.8950
+Training Macro F1:   1.0000
+Test Macro F1:       0.8945
+Inference Time:      0.04 ms/sample
+
+PER-CLASS PERFORMANCE (Fine-tuned Model)
+------------------------------------------------------------
+              precision    recall  f1-score   support
+
+     Neutral      0.878     0.970     0.922       200
+       Happy      0.855     0.885     0.870       200
+         Sad      0.917     0.825     0.868       200
+       Angry      0.938     0.900     0.918       200
+
+    accuracy                          0.895       800
+   macro avg      0.897     0.895     0.895       800
+weighted avg      0.897     0.895     0.895       800
+
+============================================================

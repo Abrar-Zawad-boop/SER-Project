@@ -1,0 +1,29 @@
+============================================================
+BASELINE MODEL PERFORMANCE REPORT
+Model: XGBoost
+Dataset: RAVDESS (English)
+============================================================
+
+OVERALL METRICS
+------------------------------------------------------------
+Training Accuracy:   1.0000
+Test Accuracy:       0.7185
+Training Macro F1:   1.0000
+Test Macro F1:       0.7060
+Training Time:       4.89 seconds
+Inference Time:      0.02 ms/sample
+
+PER-CLASS PERFORMANCE
+------------------------------------------------------------
+              precision    recall  f1-score   support
+
+     Neutral      0.688     0.579     0.629        19
+       Happy      0.705     0.816     0.756        38
+         Sad      0.632     0.615     0.623        39
+       Angry      0.838     0.795     0.816        39
+
+    accuracy                          0.719       135
+   macro avg      0.715     0.701     0.706       135
+weighted avg      0.720     0.719     0.717       135
+
+============================================================

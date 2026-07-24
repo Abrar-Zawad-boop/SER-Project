@@ -1,0 +1,54 @@
+======================================================================
+FEATURE ABLATION STUDY REPORT
+======================================================================
+
+EXPERIMENTAL SETUP
+----------------------------------------------------------------------
+Model: XGBoost (n_estimators=200, max_depth=6)
+Dataset: SUBESCO (Bengali)
+Train/Test Split: 80/20
+Random Seed: 42
+
+RESULTS
+----------------------------------------------------------------------
+Feature Combination              Dims   Accuracy       F1
+----------------------------------------------------------------------
+MFCC Only                          40     0.9187   0.9186
+MFCC + Energy                      41     0.9175   0.9175
+MFCC + Delta                       80     0.9137   0.9137
+MFCC + Delta + Energy              81     0.9087   0.9086
+Delta + Energy                     41     0.5463   0.5371
+Energy Only                         1     0.4263   0.4072
+Delta Only                         40     0.4163   0.4139
+
+======================================================================
+ANALYSIS
+======================================================================
+
+Best Combination: MFCC Only
+  Accuracy: 0.9187
+  F1 Score: 0.9186
+
+FEATURE CONTRIBUTION ANALYSIS
+----------------------------------------------------------------------
+MFCC Only                      → -0.0100 (-1.10%)
+MFCC + Delta                   → -0.0050 (-0.55%)
+MFCC + Energy                  → -0.0088 (-0.96%)
+Delta + Energy                 → +0.3625 (+39.89%)
+Delta Only                     → +0.4925 (+54.20%)
+Energy Only                    → +0.4825 (+53.09%)
+
+======================================================================
+KEY FINDINGS
+======================================================================
+
+1. MFCC is the most important feature:
+   MFCC Only: 0.9187
+   Full Model: 0.9087
+   MFCC contributes ~101.1% of performance
+
+2. Delta features add -0.0050 accuracy
+
+3. Energy features add -0.0050 accuracy
+
+======================================================================

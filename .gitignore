@@ -9,22 +9,10 @@ __pycache__/
 *.pyc
 *.pyo
 
-# Data files (usually large)
+# Large raw data (still ignore if too big)
 datasets/
-features/
-*.wav
-*.mp3
-*.flac
-*.ogg
 
-# Trained models & results
+# Uncomment these if you want to push them:
 models/
 results/
-
-# IDE files
-.vscode/
-*.code-workspace
-
-# OS files
-.DS_Store
-Thumbs.db
+# features/
