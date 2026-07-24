@@ -1,0 +1,30 @@
+# Virtual Environment
+venv/
+ser_env/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files (usually large)
+datasets/
+features/
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# Trained models & results
+models/
+results/
+
+# IDE files
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db

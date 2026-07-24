@@ -1,0 +1,24 @@
+# Speech Emotion Recognition - Python Dependencies
+
+# Core ML and Data Processing
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+xgboost>=1.5.0
+
+# Audio Processing
+librosa>=0.9.0
+soundfile>=0.10.0
+audioread>=2.1.9
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Utilities
+tqdm>=4.62.0
+
+# Optional: For advanced features
+# tensorflow>=2.8.0  # For TFLite conversion
+# onnx>=1.10.0  # For ONNX export
+# onnxruntime>=1.10.0  # For ONNX inference
